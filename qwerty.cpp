@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-    cout << "HAHHAHAHAHAH i changed it";
+    cout << "ABCDEFGHIJ";
     return 0;
 
 }
