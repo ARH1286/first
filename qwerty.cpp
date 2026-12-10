@@ -2,7 +2,9 @@
 using namespace std;
 int main()
 {
-    cout << "ABCDEFGHIJ";
+     int a = 5 ;
+     int b = 4;
+    cout << a*b;
     return 0;
 
 }
